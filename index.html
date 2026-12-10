@@ -43,6 +43,18 @@ fbq('init', '1510700877831852');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<style>
+@media (hover:hover) and (pointer:fine){
+html,body{cursor:url(img/cursor.png) 16 16,auto;cursor:-webkit-image-set(url(img/cursor.png) 1x,url(img/cursor@2x.png) 2x) 16 16,auto;cursor:image-set(url(img/cursor.png) 1x,url(img/cursor@2x.png) 2x) 16 16,auto}
+a,button,summary,.btn,label{cursor:pointer}
+.capa{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.capa .shot{transition:box-shadow .35s}
+.capa:hover{z-index:3}
+.capa-k:hover{transform:rotate(-7deg) translateY(-14px) scale(1.04)!important}
+.capa-t:hover{transform:rotate(6deg) translateY(-14px) scale(1.04)!important}
+.capa:hover .shot{box-shadow:0 22px 0 rgba(43,45,66,.18)}
+}
+</style>
 </head>
 <body>
 <div style="font-family:'DM Sans',sans-serif;color:#2B2D42;background:#FFF6E5;line-height:1.5">
@@ -76,8 +88,8 @@ fbq('track', 'PageView');
 </div>
 </div>
 <div class="herovis" style="flex:1 1 420px;min-width:0;position:relative;height:540px">
-<div style="position:absolute;left:4%;top:30px;width:56%;transform:rotate(-5deg)"><img class="shot" src="img/fk_cover.jpg" alt="Couverture du kit Enfants 6–11 ans"></div>
-<div style="position:absolute;right:2%;top:0;width:56%;transform:rotate(4deg)"><img class="shot" src="img/ft_cover.jpg" alt="Couverture du kit Adolescents 12–17 ans"></div>
+<div class="capa capa-k" style="position:absolute;left:4%;top:30px;width:56%;transform:rotate(-5deg)"><img class="shot" src="img/fk_cover.jpg" alt="Couverture du kit Enfants 6–11 ans"></div>
+<div class="capa capa-t" style="position:absolute;right:2%;top:0;width:56%;transform:rotate(4deg)"><img class="shot" src="img/ft_cover.jpg" alt="Couverture du kit Adolescents 12–17 ans"></div>
 </div>
 </div>
 
@@ -86,7 +98,7 @@ fbq('track', 'PageView');
 <div class="wrap">
 <h2 style="font:800 40px/1.15 Poppins,sans-serif;margin:0 0 36px;text-align:center">Vous reconnaissez votre quotidien ?</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
-<div style="background:#3A3D5C;border-radius:20px;padding:26px"><div style="font:700 19px Poppins,sans-serif;margin-bottom:8px;color:#FDE3A7">Le dimanche passé à préparer des activités</div><p style="margin:0;font-size:16px">La séance de lundi approche et vous cherchez encore une activité adaptée à ce patient.</p></div>
+<div style="background:#3A3D5C;border-radius:20px;padding:26px"><div style="font:700 19px Poppins,sans-serif;margin-bottom:8px;color:#FDE3A7">Le dimanche à préparer des activités</div><p style="margin:0;font-size:16px">La séance de lundi approche et vous cherchez encore une activité adaptée à ce patient.</p></div>
 <div style="background:#3A3D5C;border-radius:20px;padding:26px"><div style="font:700 19px Poppins,sans-serif;margin-bottom:8px;color:#FDE3A7">Des supports qui ne parlent pas leur langue</div><p style="margin:0;font-size:16px">Une fiche pensée pour un enfant de 7 ans paraît puérile à un ado de 15 ans. Et une fiche conçue pour les ados est trop difficile pour l'enfant.</p></div>
 <div style="background:#3A3D5C;border-radius:20px;padding:26px"><div style="font:700 19px Poppins,sans-serif;margin-bottom:8px;color:#FDE3A7">Des fiches éparpillées, sans ordre</div><p style="margin:0;font-size:16px">Vous avez plein d'activités enregistrées, mais vous ne savez pas laquelle utiliser en premier ni comment l'intégrer au plan de prise en charge.</p></div>
 </div>
@@ -139,7 +151,7 @@ fbq('track', 'PageView');
 <div style="flex:1 1 420px;min-width:0">
 <div style="display:inline-block;background:#24555D;color:#fff;border:2px solid #2B2D42;border-radius:999px;padding:5px 14px;font:700 13px Poppins,sans-serif">BONUS · 14 PAGES</div>
 <h3 style="font:800 32px/1.15 Poppins,sans-serif;margin:14px 0 12px">Livret pour la famille</h3>
-<p style="font-size:17px;margin:0 0 16px">Des pages à remettre aux parents, en langage simple : l'anxiété et la colère, que faire pendant une crise, des phrases qui valident, tableau de récompenses, règles des écrans, routine du sommeil et les adieux à l'école.</p>
+<p style="font-size:17px;margin:0 0 16px">Des pages à remettre aux parents, en langage simple : l'anxiété et la colère, que faire pendant une crise, des phrases qui valident, tableau de récompenses, règles des écrans, routine du sommeil et au revoir à l'école.</p>
 <p style="font-size:16px;margin:0 0 18px"><b>Comment ça marche :</b> vous choisissez les pages utiles pour le cas et les remettez aux parents. Chaque page a un espace pour noter ce qui a été convenu et suivre la semaine, et les parents les rapportent à la séance suivante.</p>
 <div style="background:#D3E5E2;border-radius:16px;padding:18px 20px;font-size:16px"><b>Pourquoi c'est important :</b> ce qui change en séance doit continuer à la maison. Avec des parents alignés, les progrès arrivent plus vite.</div>
 </div></div>
@@ -199,7 +211,7 @@ fbq('track', 'PageView');
 <ul style="margin:0;padding-left:20px;font-size:16px;display:flex;flex-direction:column;gap:8px">
 <li>Kit Enfants : 47 fiches</li>
 <li>Kit Adolescents : 47 fiches</li>
-<li><b>Bonus :</b> Livret pour la famille (14 fiches)</li>
+<li><b>Bonus :</b> Livret pour la famille (14 pages)</li>
 <li><b>Bonus :</b> Parcours d'utilisation (6 parcours)</li>
 <li>Accès immédiat</li>
 </ul>
@@ -237,7 +249,7 @@ fbq('track', 'PageView');
 <details style="background:#fff;border:2px solid #2B2D42;border-radius:18px;padding:18px 22px"><summary style="font:700 18px Poppins,sans-serif;cursor:pointer">Je peux imprimer autant de fois que je veux ?</summary><p style="margin:12px 0 0">Oui, pour vos patients. La revente et la diffusion du matériel ne sont pas autorisées.</p></details>
 <details style="background:#fff;border:2px solid #2B2D42;border-radius:18px;padding:18px 22px"><summary style="font:700 18px Poppins,sans-serif;cursor:pointer">Ça marche en téléconsultation ?</summary><p style="margin:12px 0 0">Oui. Vous pouvez partager la fiche à l'écran ou envoyer la page au patient pour qu'il l'imprime chez lui.</p></details>
 <details style="background:#fff;border:2px solid #2B2D42;border-radius:18px;padding:18px 22px"><summary style="font:700 18px Poppins,sans-serif;cursor:pointer">C'est un paiement unique ?</summary><p style="margin:12px 0 0">Oui. Pas d'abonnement ni de prélèvement récurrent.</p></details>
-<details style="background:#fff;border:2px solid #2B2D42;border-radius:18px;padding:18px 22px"><summary style="font:700 18px Poppins,sans-serif;cursor:pointer">Puis-je être remboursé(e) ?</summary><p style="margin:12px 0 0">Oui. Vous disposez d'une garantie de 7 jours après l'achat. Faites la demande directement sur Hotmart, notre plateforme de paiement, ou écrivez-nous à contact.maisonboussole@gmail.com.</p></details>
+<details style="background:#fff;border:2px solid #2B2D42;border-radius:18px;padding:18px 22px"><summary style="font:700 18px Poppins,sans-serif;cursor:pointer">Puis-je être remboursé ?</summary><p style="margin:12px 0 0">Oui. Vous disposez d'une garantie de 7 jours après l'achat. Faites la demande directement sur Hotmart, notre plateforme de paiement, ou écrivez-nous à contact.maisonboussole@gmail.com.</p></details>
 </div></div>
 
 <!-- CTA FINAL -->
